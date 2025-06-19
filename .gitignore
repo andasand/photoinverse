@@ -1,0 +1,31 @@
+# Ignore virtual environment folder
+photoinverse_venv/
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore system files
+.DS_Store
+
+# Ignore image thumbnails or test outputs (optional)
+*.png
+*.jpg
+*.jpeg
+
+# Ignore Jupyter notebook checkpoints (optional)
+.ipynb_checkpoints/
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore system files
+.DS_Store
+
+# Ignore image thumbnails or test outputs (optional)
+
+
+# Ignore Jupyter notebook checkpoints (optional)
+.ipynb_checkpoints/
+
