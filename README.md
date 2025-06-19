@@ -92,5 +92,6 @@ MIT License — feel free to use, modify, or share this project.
 
 ## 🙏 Credits
 
-Built by [Anand Sandhinti](https://github.com/andasand) for creative self-reflection through simple image manipulation.
+Built by [Anand Sandhinti](https://github.com/andasand) for creative self-reflection through simple image manipulation.  Big shoutout to Chat!  ![maharajji_self_reflection](https://github.com/user-attachments/assets/5092031e-d9f9-4049-8019-d1d9ea523e52)
+
 
