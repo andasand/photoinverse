@@ -55,22 +55,6 @@ The combined image will be:
 - Displayed in your default image viewer
 - Saved to your `Downloads` folder (or any path you specify)
 
----
-
-## 💾 Example Output
-
-| Original | Flipped |
-| -------- | ------- |
-|          |         |
-
-Combined result will look like this:
-
-```
-[ original ] [ flipped ]
-```
-
----
-
 ## 📆 Requirements
 
 - Python 3.x
@@ -92,6 +76,6 @@ MIT License — feel free to use, modify, or share this project.
 
 ## 🙏 Credits
 
-Built by [Anand Sandhinti](https://github.com/andasand) for creative self-reflection through simple image manipulation.  Big shoutout to Chat!  ![maharajji_self_reflection](https://github.com/user-attachments/assets/5092031e-d9f9-4049-8019-d1d9ea523e52)
+Built by [Anand Sandhinti](https://github.com/andasand) for creative self-reflection through simple image manipulation.  Big shoutout to ChatGPT!  ![maharajji_self_reflection](https://github.com/user-attachments/assets/5092031e-d9f9-4049-8019-d1d9ea523e52)
 
 
