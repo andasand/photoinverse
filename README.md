@@ -79,3 +79,7 @@ MIT License — feel free to use, modify, or share this project.
 Built by [Anand Sandhinti](https://github.com/andasand) for creative self-reflection through simple image manipulation.  Big shoutout to ChatGPT!  ![maharajji_self_reflection](https://github.com/user-attachments/assets/5092031e-d9f9-4049-8019-d1d9ea523e52)
 
 
+
+## Capstone-style project documentation
+
+See the [capstone dossier](docs/capstone/README.md) for the project question, evidence, requirements, architecture diagram, ethical and sustainability considerations, illustrative code, evaluation plan and reflection. This is a documentation framework; it does not imply course approval or validated deployment.
